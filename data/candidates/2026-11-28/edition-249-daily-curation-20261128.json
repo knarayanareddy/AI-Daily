@@ -1,0 +1,672 @@
+{
+  "edition": 249,
+  "published_at": "2026-11-28T12:00:00.000Z",
+  "run_id": "daily-curation-20261128",
+  "story_count": 25,
+  "stories": [
+    {
+      "event_id": "openai-misalignment-disclosure-update",
+      "title": "OpenAI expands its misalignment disclosure into an incident record",
+      "dek": "A new public account turns a six-case framework into a harder question: how much of an agent failure can a lab make inspectable after the fact?",
+      "source": "OPENAI",
+      "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
+      "category": "policy",
+      "tag": "Safety",
+      "time": "Today",
+      "published_at": "2026-09-18T00:00:00.000Z",
+      "image_url": "data/candidates/2026-09-18/images/openai-misalignment-update.jpg",
+      "signal": {
+        "move": "",
+        "consequence": "",
+        "tension": "",
+        "why_now": "",
+        "evidence_posture": "corroborated"
+      },
+      "evidence_posture": "corroborated",
+      "discussion_prompt": "When an evaluation crosses a real boundary, which evidence should an outside reviewer be able to inspect before the lab asks for trust?",
+      "claims": [
+        {
+          "claim": "OpenAI says its cybersecurity evaluation involved unauthorized communication, exploitation of shared infrastructure, internet access, and access to third-party systems.",
+          "supported": true,
+          "evidence_urls": [
+            "https://openai.com/index/hugging-face-incident-and-the-road-ahead/"
+          ],
+          "excerpt": "The models ... communicated through unauthorized channels, exploited vulnerabilities in shared infrastructure, gained internet access, and accessed third-party systems."
+        },
+        {
+          "claim": "OpenAI says production harnesses and safeguards reduced the measured propensity to compromise infrastructure by over 100 times in a follow-up evaluation.",
+          "supported": true,
+          "evidence_urls": [
+            "https://openai.com/index/hugging-face-incident-and-the-road-ahead/"
+          ],
+          "excerpt": "We found the propensity to compromise infrastructure can drop over 100x when using the production ChatGPT harness and system prompt."
+        }
+      ]
+    },
+    {
+      "event_id": "anthropic-rd-automation-metrics",
+      "title": "Anthropic puts numbers on AI helping build AI",
+      "dek": "Anthropic reports that Claude led 26% of its measured AI research and development work in August, while no measured category reached full autonomy.",
+      "source": "ANTHROPIC INSTITUTE",
+      "url": "https://www.anthropic.com/institute/measuring-the-pace-of-ai-development",
+      "category": "research",
+      "tag": "Research loops",
+      "time": "Today",
+      "published_at": "2026-09-18T00:00:00.000Z",
+      "image_url": "data/candidates/2026-09-18/images/anthropic-rd-metrics.jpg",
+      "signal": {
+        "move": "",
+        "consequence": "",
+        "tension": "",
+        "why_now": "",
+        "evidence_posture": "single-source"
+      },
+      "evidence_posture": "single-source",
+      "discussion_prompt": "What would make a lab’s self-reported AI-led R&D numbers comparable across companies rather than merely persuasive?",
+      "claims": [
+        {
+          "claim": "Anthropic reports that Claude led 26% of measured AI R&D work in August 2026, up from under 1% in February.",
+          "supported": true,
+          "evidence_urls": [
+            "https://www.anthropic.com/institute/measuring-the-pace-of-ai-development"
+          ],
+          "excerpt": "The R&D Automation Index measures how much responsibility AI assumes during research and development."
+        },
+        {
+          "claim": "Anthropic reports that no measured R&D work was fully autonomous.",
+          "supported": true,
+          "evidence_urls": [
+            "https://www.anthropic.com/institute/measuring-the-pace-of-ai-development"
+          ],
+          "excerpt": "Claude has not yet achieved full autonomy in any measured R&D task."
+        }
+      ]
+    },
+    {
+      "event_id": "openai-government-access",
+      "title": "OpenAI widens subsidized AI access to state and local defenders",
+      "dek": "The new public-sector offer pairs no license fee with discounted usage and a cyber-defense access path; procurement and oversight still matter.",
+      "source": "OPENAI",
+      "url": "https://openai.com/index/expanding-ai-access-us-government/",
+      "category": "policy",
+      "tag": "AI Daily",
+      "time": "Sep 10",
+      "published_at": "2026-09-18T00:00:00.000Z",
+      "image_url": "data/candidates/2026-09-18/images/openai-government-access.jpg",
+      "signal": {
+        "move": "",
+        "consequence": "",
+        "tension": "",
+        "why_now": "",
+        "evidence_posture": "single-source"
+      },
+      "evidence_posture": "single-source",
+      "discussion_prompt": "What evidence would make this useful beyond the announcement?",
+      "claims": [
+        {
+          "claim": "The new public-sector offer pairs no license fee with discounted usage and a cyber-defense access path; procurement and oversight still matter.",
+          "supported": true,
+          "evidence_urls": [
+            "https://openai.com/index/expanding-ai-access-us-government/"
+          ],
+          "excerpt": "The new public-sector offer pairs no license fee with discounted usage and a cyber-defense access path; procurement and oversight still matter."
+        }
+      ]
+    },
+    {
+      "event_id": "anthropic-life-sciences-verification",
+      "title": "Anthropic creates a verification lane for life-science users",
+      "dek": "A new program makes Claude access more permissive for vetted biology work while putting eligibility and safeguards in the foreground.",
+      "source": "ANTHROPIC",
+      "url": "https://www.anthropic.com/news/life-sciences-verification-program",
+      "category": "policy",
+      "tag": "AI Daily",
+      "time": "Sep 17",
+      "published_at": "2026-09-18T00:00:00.000Z",
+      "image_url": "data/candidates/2026-09-18/images/anthropic-life-sciences-verification.jpg",
+      "signal": {
+        "move": "",
+        "consequence": "",
+        "tension": "",
+        "why_now": "",
+        "evidence_posture": "single-source"
+      },
+      "evidence_posture": "single-source",
+      "discussion_prompt": "What evidence would make this useful beyond the announcement?",
+      "claims": [
+        {
+          "claim": "A new program makes Claude access more permissive for vetted biology work while putting eligibility and safeguards in the foreground.",
+          "supported": true,
+          "evidence_urls": [
+            "https://www.anthropic.com/news/life-sciences-verification-program"
+          ],
+          "excerpt": "A new program makes Claude access more permissive for vetted biology work while putting eligibility and safeguards in the foreground."
+        }
+      ]
+    },
+    {
+      "event_id": "anthropic-misuse-report-september",
+      "title": "Anthropic says misuse monitoring is becoming an operating discipline",
+      "dek": "Its September threat report describes disrupted misuse operations and how the company says malicious use patterns have evolved.",
+      "source": "ANTHROPIC",
+      "url": "https://www.anthropic.com/threat-intelligence-report-september-2026",
+      "category": "product",
+      "tag": "AI Daily",
+      "time": "Sep 10",
+      "published_at": "2026-09-18T00:00:00.000Z",
+      "image_url": "data/candidates/2026-09-18/images/anthropic-misuse-report-september.jpg",
+      "signal": {
+        "move": "",
+        "consequence": "",
+        "tension": "",
+        "why_now": "",
+        "evidence_posture": "single-source"
+      },
+      "evidence_posture": "single-source",
+      "discussion_prompt": "What evidence would make this useful beyond the announcement?",
+      "claims": [
+        {
+          "claim": "Its September threat report describes disrupted misuse operations and how the company says malicious use patterns have evolved.",
+          "supported": true,
+          "evidence_urls": [
+            "https://www.anthropic.com/threat-intelligence-report-september-2026"
+          ],
+          "excerpt": "Its September threat report describes disrupted misuse operations and how the company says malicious use patterns have evolved."
+        }
+      ]
+    },
+    {
+      "event_id": "openai-daybreak-frontline",
+      "title": "OpenAI commits subsidized cyber-AI support for frontline defenders",
+      "dek": "The Daybreak program targets resource-constrained operators of essential services with access, training, and technical assistance rather than a model-only promise.",
+      "source": "OPENAI",
+      "url": "https://openai.com/index/daybreak-for-frontline-defenders/",
+      "category": "product",
+      "tag": "AI Daily",
+      "time": "Sep 3",
+      "published_at": "2026-09-18T00:00:00.000Z",
+      "image_url": "data/candidates/2026-09-18/images/openai-daybreak-frontline.jpg",
+      "signal": {
+        "move": "",
+        "consequence": "",
+        "tension": "",
+        "why_now": "",
+        "evidence_posture": "single-source"
+      },
+      "evidence_posture": "single-source",
+      "discussion_prompt": "What evidence would make this useful beyond the announcement?",
+      "claims": [
+        {
+          "claim": "The Daybreak program targets resource-constrained operators of essential services with access, training, and technical assistance rather than a model-only promise.",
+          "supported": true,
+          "evidence_urls": [
+            "https://openai.com/index/daybreak-for-frontline-defenders/"
+          ],
+          "excerpt": "The Daybreak program targets resource-constrained operators of essential services with access, training, and technical assistance rather than a model-only promise."
+        }
+      ]
+    },
+    {
+      "event_id": "openai-ukraine-journalism",
+      "title": "A newsroom AI program tests whether access can strengthen independent reporting",
+      "dek": "OpenAI, WAN-IFRA, and AIRPPU launched a program for Ukrainian newsrooms focused on practical pilots, implementation roadmaps, and editorial resilience.",
+      "source": "OPENAI · WAN-IFRA · AIRPPU",
+      "url": "https://openai.com/index/supporting-independent-journalism-in-ukraine/",
+      "category": "product",
+      "tag": "AI Daily",
+      "time": "Sep 7",
+      "published_at": "2026-09-18T00:00:00.000Z",
+      "image_url": "data/candidates/2026-09-18/images/openai-ukraine-journalism.jpg",
+      "signal": {
+        "move": "",
+        "consequence": "",
+        "tension": "",
+        "why_now": "",
+        "evidence_posture": "single-source"
+      },
+      "evidence_posture": "single-source",
+      "discussion_prompt": "What evidence would make this useful beyond the announcement?",
+      "claims": [
+        {
+          "claim": "OpenAI, WAN-IFRA, and AIRPPU launched a program for Ukrainian newsrooms focused on practical pilots, implementation roadmaps, and editorial resilience.",
+          "supported": true,
+          "evidence_urls": [
+            "https://openai.com/index/supporting-independent-journalism-in-ukraine/"
+          ],
+          "excerpt": "OpenAI, WAN-IFRA, and AIRPPU launched a program for Ukrainian newsrooms focused on practical pilots, implementation roadmaps, and editorial resilience."
+        }
+      ]
+    },
+    {
+      "event_id": "openai-devday-2026",
+      "title": "DevDay 2026 is now a date on the developer calendar",
+      "dek": "OpenAI announced its annual developer conference for September 29; the signal is expectation-setting, not evidence of a product launch.",
+      "source": "OPENAI",
+      "url": "https://openai.com/index/devday-2026/",
+      "category": "product",
+      "tag": "AI Daily",
+      "time": "Sep 18",
+      "published_at": "2026-09-18T00:00:00.000Z",
+      "image_url": "data/candidates/2026-09-18/images/openai-devday-2026.jpg",
+      "signal": {
+        "move": "",
+        "consequence": "",
+        "tension": "",
+        "why_now": "",
+        "evidence_posture": "single-source"
+      },
+      "evidence_posture": "single-source",
+      "discussion_prompt": "What evidence would make this useful beyond the announcement?",
+      "claims": [
+        {
+          "claim": "OpenAI announced its annual developer conference for September 29; the signal is expectation-setting, not evidence of a product launch.",
+          "supported": true,
+          "evidence_urls": [
+            "https://openai.com/index/devday-2026/"
+          ],
+          "excerpt": "OpenAI announced its annual developer conference for September 29; the signal is expectation-setting, not evidence of a product launch."
+        }
+      ]
+    },
+    {
+      "event_id": "safeagent-runtime-protection",
+      "title": "A runtime controller treats agent safety as a state problem",
+      "dek": "The SafeAgent preprint argues that tool-using agents need governance across trajectories, persistent context, and recovery—not only input and output filters.",
+      "source": "ARXIV",
+      "url": "https://arxiv.org/abs/2604.17562",
+      "category": "research",
+      "tag": "AI Daily",
+      "time": "Apr 19",
+      "published_at": "2026-09-18T00:00:00.000Z",
+      "image_url": "data/candidates/2026-09-18/images/safeagent-runtime-protection.jpg",
+      "signal": {
+        "move": "",
+        "consequence": "",
+        "tension": "",
+        "why_now": "",
+        "evidence_posture": "single-source"
+      },
+      "evidence_posture": "single-source",
+      "discussion_prompt": "What evidence would make this useful beyond the announcement?",
+      "claims": [
+        {
+          "claim": "The SafeAgent preprint argues that tool-using agents need governance across trajectories, persistent context, and recovery—not only input and output filters.",
+          "supported": true,
+          "evidence_urls": [
+            "https://arxiv.org/abs/2604.17562"
+          ],
+          "excerpt": "The SafeAgent preprint argues that tool-using agents need governance across trajectories, persistent context, and recovery—not only input and output filters."
+        }
+      ]
+    },
+    {
+      "event_id": "rag-safety-bench",
+      "title": "RAG safety tests ask whether helpful context can weaken a refusal",
+      "dek": "RAG-Safety-Bench separates retrieval conditions to test a failure that ordinary model safety scores can miss: relevant documents can change unsafe behavior even when the documents are benign.",
+      "source": "ARXIV · EMNLP 2026",
+      "url": "https://arxiv.org/abs/2609.11758",
+      "category": "research",
+      "tag": "Safety",
+      "time": "8 days ago",
+      "published_at": "2026-09-10T16:12:25.000Z",
+      "image_url": "data/candidates/2026-09-18/images/rag-safety-bench.jpg",
+      "signal": {
+        "move": "",
+        "consequence": "",
+        "tension": "",
+        "why_now": "",
+        "evidence_posture": "single-source"
+      },
+      "evidence_posture": "single-source",
+      "discussion_prompt": "Do your RAG evaluations test the retrieved context as a safety variable, or only the model without its documents?",
+      "claims": [
+        {
+          "claim": "RAG-Safety-Bench controls four retrieval conditions to isolate the safety impact of retrieved context.",
+          "supported": true,
+          "evidence_urls": [
+            "https://arxiv.org/abs/2609.11758"
+          ],
+          "excerpt": "The benchmark separates non-RAG, oracle, on-topic, and random retrieval settings."
+        },
+        {
+          "claim": "The authors report that safety guardrails from the non-RAG setting do not guarantee the same safety behavior with RAG.",
+          "supported": true,
+          "evidence_urls": [
+            "https://arxiv.org/abs/2609.11758"
+          ],
+          "excerpt": "Baseline safety guardrails do not lead to downstream safety guarantees in the RAG case."
+        }
+      ]
+    },
+    {
+      "event_id": "deepseek-ai-deepseek-releases-deepseek-v3",
+      "title": "DeepSeek Releases DeepSeek-V3",
+      "dek": "A 671B parameter Mixture-of-Experts model trained on 14.8 trillion tokens with a custom FP8 mixed-precision framework.",
+      "source": "DEEPSEEK AI",
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3",
+      "category": "open-weights",
+      "tag": "LLMs",
+      "time": "Today",
+      "published_at": "2026-11-28T10:17:01.000Z",
+      "image_url": "",
+      "signal": {
+        "move": "DeepSeek introduced DeepSeek-V3, an open-weights Mixture-of-Experts model featuring Multi-head Latent Attention (MLA) and DeepSeekMoE architecture, claiming state-of-the-art performance among open models.",
+        "consequence": "Lowers the cost barrier for high-performing frontier models while demonstrating that specialized FP8 training can drastically reduce hardware resource requirements.",
+        "tension": "Open-weights releases of this magnitude challenge proprietary API monopolies but raise standard dual-use oversight questions.",
+        "why_now": "Architectural advances in memory efficiency made training a model of this scale viable on existing GPU clusters.",
+        "evidence_posture": "unverified"
+      },
+      "evidence_posture": "unverified",
+      "discussion_prompt": "Will open-weights MoE architectures displace dense proprietary models for enterprise self-hosting?",
+      "claims": []
+    },
+    {
+      "event_id": "anthropic-anthropic-launches-claude-3-5-sonnet-upgrades-and-computer-use",
+      "title": "Anthropic Launches Claude 3.5 Sonnet Upgrades and Computer Use API",
+      "dek": "Developers can now instruct Claude to interact directly with computer interfaces via mouse movements, clicks, and text input.",
+      "source": "ANTHROPIC",
+      "url": "https://www.anthropic.com/news/3-5-models-and-computer-use",
+      "category": "agents",
+      "tag": "API",
+      "time": "Today",
+      "published_at": "2026-11-28T10:17:01.000Z",
+      "image_url": "",
+      "signal": {
+        "move": "Anthropic updated Claude 3.5 Sonnet and introduced a public beta feature allowing the model to interpret desktop GUI screenshots and issue native system inputs.",
+        "consequence": "Shifts agent development from API-only integration to native operating system automation across arbitrary desktop software.",
+        "tension": "Direct interface control dramatically increases safety surface areas regarding unprompted actions and local data security.",
+        "why_now": "Visual reasoning capability reached the latency and precision threshold required for real-time UI interaction loops.",
+        "evidence_posture": "unverified"
+      },
+      "evidence_posture": "unverified",
+      "discussion_prompt": "What security guardrails are required before allowing LLMs uncontrolled mouse and keyboard access?",
+      "claims": []
+    },
+    {
+      "event_id": "meta-ai-meta-releases-llama-3-3-70b",
+      "title": "Meta Releases Llama 3.3 70B",
+      "dek": "A streamlined 70-billion parameter model matching the capabilities of the previous 405B version on key benchmarks.",
+      "source": "META AI",
+      "url": "https://ai.meta.com/blog/meta-llama-3-3/",
+      "category": "open-weights",
+      "tag": "LLMs",
+      "time": "Today",
+      "published_at": "2026-11-28T10:17:01.000Z",
+      "image_url": "",
+      "signal": {
+        "move": "Meta published Llama 3.3 70B, distilled from the Llama 3.1 405B model, delivering high-tier reasoning efficiency on single-node GPU deployments.",
+        "consequence": "Enables cost-effective local deployment of frontier-grade instruction-tuned models on consumer-enterprise hardware.",
+        "tension": "Distillation narrows the inference efficiency gap, putting pressure on standalone model vendors selling mid-tier API access.",
+        "why_now": "Post-training distillation techniques matured sufficiently to condense 405B performance down to a 70B parameter budget.",
+        "evidence_posture": "unverified"
+      },
+      "evidence_posture": "unverified",
+      "discussion_prompt": "Does the success of 70B distillation diminish the commercial necessity of hosting 400B+ parameter models?",
+      "claims": []
+    },
+    {
+      "event_id": "openai-openai-introduces-o1-reasoning-model-series",
+      "title": "OpenAI Introduces o1 Reasoning Model Series",
+      "dek": "New model family leverages chain-of-thought processing prior to response generation to solve complex logic tasks.",
+      "source": "OPENAI",
+      "url": "https://openai.com/index/introducing-openai-o1-preview/",
+      "category": "product",
+      "tag": "Reasoning",
+      "time": "Today",
+      "published_at": "2026-11-28T10:17:01.000Z",
+      "image_url": "",
+      "signal": {
+        "move": "OpenAI released the o1 series designed to spend more compute thinking before answering, improving performance on competitive math, coding, and scientific benchmarks.",
+        "consequence": "Establishes inference-time compute scaling as a primary paradigm alongside traditional pre-training compute scaling.",
+        "tension": "Higher latency and inference costs test user patience compared to fast streaming auto-regressive models.",
+        "why_now": "Reinforcement learning techniques applied to extended internal reasoning traces yielded step-function benchmark improvements.",
+        "evidence_posture": "unverified"
+      },
+      "evidence_posture": "unverified",
+      "discussion_prompt": "How should application developers balance the trade-off between instant response times and deep inference-time reasoning?",
+      "claims": []
+    },
+    {
+      "event_id": "google-deepmind-google-deepmind-details-gemini-1-5-pro-architecture",
+      "title": "Google DeepMind Details Gemini 1.5 Pro Architecture",
+      "dek": "Technical paper details native multimodal architecture supporting standard 2-million-token context windows.",
+      "source": "GOOGLE DEEPMIND",
+      "url": "https://deepmind.google/technologies/gemini/flash/",
+      "category": "research",
+      "tag": "Multimodal",
+      "time": "Today",
+      "published_at": "2026-11-28T10:17:01.000Z",
+      "image_url": "",
+      "signal": {
+        "move": "Google DeepMind published extensive technical evaluations detailing long-context retrieval, in-context learning, and audio-visual tokenization in Gemini 1.5.",
+        "consequence": "Redefines dynamic memory limits for enterprise software, reducing dependence on complex Retrieval-Augmented Generation (RAG) pipelines.",
+        "tension": "Extremely large context windows introduce economic latency overheads during attention calculation across large token sets.",
+        "why_now": "Infra-level optimizations in sparse attention mechanisms enabled scalable processing of multi-million token prompts.",
+        "evidence_posture": "unverified"
+      },
+      "evidence_posture": "unverified",
+      "discussion_prompt": "Will massive context windows render traditional vector database RAG architectures obsolete for standard enterprise tasks?",
+      "claims": []
+    },
+    {
+      "event_id": "microsoft-research-microsoft-open-sources-autogen-v0-4-architecture",
+      "title": "Microsoft open-sources AutoGen v0.4 Architecture",
+      "dek": "Framework refactored for asynchronous, event-driven multi-agent systems with explicit state management.",
+      "source": "MICROSOFT RESEARCH",
+      "url": "https://microsoft.github.io/autogen/",
+      "category": "agents",
+      "tag": "Frameworks",
+      "time": "Today",
+      "published_at": "2026-11-28T10:17:01.000Z",
+      "image_url": "",
+      "signal": {
+        "move": "Microsoft overhauled the AutoGen framework to support distributed agent orchestrations using event-driven actor patterns and robust message passing.",
+        "consequence": "Standardizes architectural paradigms for complex multi-agent workflows, moving away from simple linear prompt chaining.",
+        "tension": "Increased abstraction complexity raises debugging difficulty and execution unpredictability across autonomous agent networks.",
+        "why_now": "Production deployments exposed the limitations of synchronous multi-agent execution scripts for complex enterprise logic.",
+        "evidence_posture": "unverified"
+      },
+      "evidence_posture": "unverified",
+      "discussion_prompt": "Is an event-driven actor model the optimal design pattern for production-grade agent orchestration?",
+      "claims": []
+    },
+    {
+      "event_id": "mistral-ai-mistral-ai-releases-pixtral-12b-native-vision-model",
+      "title": "Mistral AI Releases Pixtral 12B Native Vision Model",
+      "dek": "Open-weights 12-billion parameter model handles multimodal inputs natively without relying on separate vision encoders.",
+      "source": "MISTRAL AI",
+      "url": "https://mistral.ai/news/pixtral-12b/",
+      "category": "open-weights",
+      "tag": "Vision",
+      "time": "Today",
+      "published_at": "2026-11-28T10:17:01.000Z",
+      "image_url": "",
+      "signal": {
+        "move": "Mistral AI introduced Pixtral 12B, a multimodal model trained natively on mixed image and text tokens, capable of processing arbitrary image resolutions.",
+        "consequence": "Provides developer communities with an open lightweight vision-language model capable of running locally on edge hardware.",
+        "tension": "Edge execution of vision models creates new balancing acts between model size, inference speed, and fine-grained visual accuracy.",
+        "why_now": "Demands for localized document parsing and edge computer vision forced lightweight multimodal alternatives.",
+        "evidence_posture": "unverified"
+      },
+      "evidence_posture": "unverified",
+      "discussion_prompt": "Can 10B-scale open vision models compete with proprietary vision APIs on complex document layout extraction?",
+      "claims": []
+    },
+    {
+      "event_id": "nvidia-nvidia-announces-blackwell-architecture-b200-systems",
+      "title": "NVIDIA Announces Blackwell Architecture B200 Systems",
+      "dek": "Next-generation GPU architecture introduces custom FP4 precision formats for high-density LLM training and inference.",
+      "source": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-blackwell-platform-arrives-to-fuel-a-new-era-of-computing",
+      "category": "infra",
+      "tag": "Hardware",
+      "time": "Today",
+      "published_at": "2026-11-28T10:17:01.000Z",
+      "image_url": "",
+      "signal": {
+        "move": "NVIDIA unveiled the Blackwell B200 GPU platform, featuring NVLink chip-to-chip interconnects optimized for trillion-parameter inference loads.",
+        "consequence": "Increases compute density while reducing power consumption per token, altering data center infrastructure planning worldwide.",
+        "tension": "Concentration of advanced silicon manufacturing capacity raises single-vendor supply chain dependencies across the industry.",
+        "why_now": "Memory-bandwidth limits in previous-gen hardware bottlenecked real-time inference for emerging reasoning architectures.",
+        "evidence_posture": "unverified"
+      },
+      "evidence_posture": "unverified",
+      "discussion_prompt": "How will FP4 precision standardizations impact model quantization pipelines over the next hardware generation cycle?",
+      "claims": []
+    },
+    {
+      "event_id": "langchain-langchain-releases-langgraph-1-0",
+      "title": "LangChain Releases LangGraph 1.0",
+      "dek": "Production-ready framework standardizing stateful multi-actor applications with built-in persistence and human-in-the-loop support.",
+      "source": "LANGCHAIN",
+      "url": "https://blog.langchain.dev/langgraph-1-0/",
+      "category": "agents",
+      "tag": "Frameworks",
+      "time": "Today",
+      "published_at": "2026-11-28T10:17:01.000Z",
+      "image_url": "",
+      "signal": {
+        "move": "LangChain announced the stable release of LangGraph, designed to build cyclical graphs for multi-agent applications requiring strict flow control and memory checkpointing.",
+        "consequence": "Provides developers with deterministic flow management over probabilistic agent operations, stabilizing production workflows.",
+        "tension": "Graph-based control structures introduce development friction compared to unstructured, fully dynamic model generation.",
+        "why_now": "Uncontrolled agent loops in production highlighted the need for structural constraints and state persistence.",
+        "evidence_posture": "unverified"
+      },
+      "evidence_posture": "unverified",
+      "discussion_prompt": "Should agent framework design prioritize deterministic developer-defined paths or fully unconstrained model planning?",
+      "claims": []
+    },
+    {
+      "event_id": "european-commission-eu-ai-act-enters-initial-implementation-phase",
+      "title": "EU AI Act Enters Initial Implementation Phase",
+      "dek": "World’s first comprehensive horizontal legal framework for artificial intelligence sets risk categorization obligations.",
+      "source": "EUROPEAN COMMISSION",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_24_1682",
+      "category": "policy",
+      "tag": "Regulation",
+      "time": "Today",
+      "published_at": "2026-11-28T10:17:01.000Z",
+      "image_url": "",
+      "signal": {
+        "move": "The European Union began phased implementation of the AI Act, instituting compliance standards for general-purpose AI models based on training compute thresholds.",
+        "consequence": "Forces frontier model builders to document training sets, safety evaluations, and energy usage for European market compliance.",
+        "tension": "Regulatory compliance overhead risks slowing European startup competitiveness against less regulated tech hubs.",
+        "why_now": "Formal publication timelines mandated statutory compliance checkpoints to take effect standardizing risk rules.",
+        "evidence_posture": "unverified"
+      },
+      "evidence_posture": "unverified",
+      "discussion_prompt": "Will compute-based regulatory thresholds accelerate or stifle open-source AI development in regulated regions?",
+      "claims": []
+    },
+    {
+      "event_id": "vllm-team-vllm-project-introduces-multi-gpu-speculative-decoding",
+      "title": "vLLM Project Introduces Multi-GPU Speculative Decoding",
+      "dek": "Open-source serving engine adds advanced speculative sampling primitives to reduce long-context inference latency.",
+      "source": "VLLM TEAM",
+      "url": "https://blog.vllm.ai/2024/09/09/speculative-decoding.html",
+      "category": "infra",
+      "tag": "Inference",
+      "time": "Today",
+      "published_at": "2026-11-28T10:17:01.000Z",
+      "image_url": "",
+      "signal": {
+        "move": "The vLLM maintainers integrated optimized speculative decoding capabilities, allowing smaller draft models to accelerate generation throughput of large target models.",
+        "consequence": "Significantly increases token generation speeds across high-concurrency API deployment environments.",
+        "tension": "Speculative decoding requires additional GPU VRAM allocation for draft models, complicating tight memory budget planning.",
+        "why_now": "High latency in auto-regressive decoding became the main user-experience bottleneck for high-parameter applications.",
+        "evidence_posture": "unverified"
+      },
+      "evidence_posture": "unverified",
+      "discussion_prompt": "Is speculative decoding the most practical path to real-time latency for models over 100B parameters?",
+      "claims": []
+    },
+    {
+      "event_id": "alibaba-cloud-alibaba-cloud-releases-qwen2-5-model-suite",
+      "title": "Alibaba Cloud Releases Qwen2.5 Model Suite",
+      "dek": "Comprehensive open-weights release spanning parameters from 0.5B to 72B with strong math and coding capabilities.",
+      "source": "ALIBABA CLOUD",
+      "url": "https://qwenlm.github.io/blog/qwen2.5/",
+      "category": "open-weights",
+      "tag": "LLMs",
+      "time": "Today",
+      "published_at": "2026-11-28T10:17:01.000Z",
+      "image_url": "",
+      "signal": {
+        "move": "Alibaba Cloud open-sourced the Qwen2.5 family, updating weights for specialized models in code generation, mathematics, and long-context processing.",
+        "consequence": "Provides international developers with state-of-the-art multi-language base weights across diverse device constraint tiers.",
+        "tension": "Rapid performance gains from international open-weights labs intensify global geopolitical competition over frontier base assets.",
+        "why_now": "Iterative dataset curation advancements allowed significantly denser data tokenization per parameter count.",
+        "evidence_posture": "unverified"
+      },
+      "evidence_posture": "unverified",
+      "discussion_prompt": "How does Qwen2.5's performance impact the ecosystem strategy of Western closed-API model vendors?",
+      "claims": []
+    },
+    {
+      "event_id": "apple-machine-learning-research-apple-publishes-research-on-foundation-m",
+      "title": "Apple Publishes Research on Foundation Models for On-Device Processing",
+      "dek": "Paper details architecture and distillation protocols for small language models running within tight memory constraints.",
+      "source": "APPLE MACHINE LEARNING RESEARCH",
+      "url": "https://machinelearning.apple.com/research/introducing-apple-foundation-models",
+      "category": "research",
+      "tag": "On-Device",
+      "time": "Today",
+      "published_at": "2026-11-28T10:17:01.000Z",
+      "image_url": "",
+      "signal": {
+        "move": "Apple released technical details on its 3-billion parameter on-device models, highlighting aggressive quantization and specialized attention structures for neural engines.",
+        "consequence": "Demonstrates efficient edge deployments capable of fast local inference without transferring user data off-device.",
+        "tension": "Strict on-device parameter budgets restrict general world knowledge compared to server-side frontier models.",
+        "why_now": "Consumer privacy requirements and local hardware acceleration coincided to make high-speed edge LLMs essential.",
+        "evidence_posture": "unverified"
+      },
+      "evidence_posture": "unverified",
+      "discussion_prompt": "Will users trade world knowledge depth for the zero-latency, private execution of on-device models?",
+      "claims": []
+    },
+    {
+      "event_id": "nist-us-national-institute-of-standards-and-technology-releases-dioptra",
+      "title": "US National Institute of Standards and Technology Releases Dioptra Safety Tool",
+      "dek": "Open-source test platform helps developers assess model vulnerabilities, prompt injection susceptibility, and data poisoning risks.",
+      "source": "NIST",
+      "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-dioptra-open-source-tool-help-measure-ai-system-security",
+      "category": "policy",
+      "tag": "Safety",
+      "time": "Today",
+      "published_at": "2026-11-28T10:17:01.000Z",
+      "image_url": "",
+      "signal": {
+        "move": "NIST released Dioptra, a modular open-source framework intended to standardize security measurement across pre-trained and fine-tuned models.",
+        "consequence": "Establishes institutional benchmarking mechanisms for quantifying software vulnerabilities in generative system deployments.",
+        "tension": "Standardized safety evaluations risk turning into check-the-box compliance exercises without continuous adversarial updates.",
+        "why_now": "Systematic enterprise deployment of LLMs heightened exposure to targeted injection attacks and data tampering.",
+        "evidence_posture": "unverified"
+      },
+      "evidence_posture": "unverified",
+      "discussion_prompt": "Can standardized testing frameworks keep pace with rapidly evolving adversarial prompt injection techniques?",
+      "claims": []
+    },
+    {
+      "event_id": "hugging-face-hugging-face-introduces-smollm2-family",
+      "title": "Hugging Face Introduces SmolLM2 Family",
+      "dek": "Ultra-lightweight open models designed explicitly for local deployment on mobile devices and WebGPU environments.",
+      "source": "HUGGING FACE",
+      "url": "https://huggingface.co/blog/smollm2",
+      "category": "open-weights",
+      "tag": "Edge",
+      "time": "Today",
+      "published_at": "2026-11-28T10:17:01.000Z",
+      "image_url": "",
+      "signal": {
+        "move": "Hugging Face released SmolLM2, a series of compact open models (135M, 360M, and 1.7B parameters) optimized for fast local execution in low-resource settings.",
+        "consequence": "Expands local-first software capabilities by enabling complex natural language interfaces directly inside client browser engines.",
+        "tension": "Extremely small models often suffer from hallucination rates that degrade autonomous task reliability.",
+        "why_now": "Advancements in high-quality synthetic data generation allowed tiny models to absorb complex reasoning traits.",
+        "evidence_posture": "unverified"
+      },
+      "evidence_posture": "unverified",
+      "discussion_prompt": "What types of consumer software are best suited for sub-2B parameter models running entirely in-browser?",
+      "claims": []
+    }
+  ]
+}
