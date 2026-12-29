@@ -1,14 +1,15 @@
 import { createServer } from 'node:http';
 import { spawn } from 'node:child_process';
 import { readFile, readdir } from 'node:fs/promises';
-import { extname, join, normalize } from 'node:path';
+import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { migrate, getState, setState, saveDecision, decisions, audit, createCorrection, corrections, consumeRateLimit } from './workers/ops-db.mjs';
 import { callback, currentUser, login, logout } from './workers/ops-auth.mjs';
 
-const root=fileURLToPath(new URL('./',import.meta.url)),data=join(root,'data'),port=Number(process.env.PORT||4174);const types={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.json':'application/json; charset=utf-8'};
-const json=(res,status,body)=>{res.writeHead(status,{'content-type':'application/json; charset=utf-8','cache-control':'no-store','access-control-allow-origin':'same-origin'});res.end(JSON.stringify(body))};
-async function body(req){if(!String(req.headers['content-type']||'').toLowerCase().startsWith('application/json'))throw Error('JSON content type required');let raw='';for await(const chunk of req)raw+=chunk;if(raw.length>100000)throw Error('request too large');return raw?JSON.parse(raw):{}}
+const root=fileURLToPath(new URL('./',import.meta.url)),data=join(root,'data'),port=Number(process.env.PORT||4174);const publicAssets={'/ops.html':{file:'ops.html',type:'text/html; charset=utf-8'},'/ops.css':{file:'ops.css',type:'text/css; charset=utf-8'},'/ops.js':{file:'ops.js',type:'text/javascript; charset=utf-8'}};
+const securityHeaders={'x-content-type-options':'nosniff','x-frame-options':'DENY','referrer-policy':'no-referrer','content-security-policy':"default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"};
+const json=(res,status,body)=>{res.writeHead(status,{'content-type':'application/json; charset=utf-8','cache-control':'no-store',...securityHeaders});res.end(JSON.stringify(body))};
+async function body(req){const fail=(message)=>{const error=new Error(message);error.status=400;return error};if(!String(req.headers['content-type']||'').toLowerCase().startsWith('application/json'))throw fail('JSON content type required');let raw='';let bytes=0;for await(const chunk of req){bytes+=chunk.length;if(bytes>100000)throw fail('request too large');raw+=chunk}try{return raw?JSON.parse(raw):{}}catch{throw fail('invalid JSON')}}
 async function readJson(path,fallback){try{return JSON.parse(await readFile(join(data,path),'utf8'))}catch{return fallback}}
 async function latest(prefix){try{const files=(await readdir(data)).filter(f=>f.startsWith(prefix)&&f.endsWith('.json')).sort();return files.length?readJson(files.at(-1),null):null}catch{return null}}
 export function sameOrigin(req) { const source = req.headers.origin || req.headers.referer; if (!source) return false; try { return new URL(source).host === req.headers.host; } catch { return false; } }
@@ -27,5 +28,9 @@ async function operator(req,res,url){if(['POST','PUT','PATCH','DELETE'].includes
 }
 function clientAddress(req) { if (process.env.TRUSTED_PROXY === 'true') { const forwarded = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim(); if (forwarded) return forwarded; } return req.socket.remoteAddress || 'unknown'; }
 async function rateLimit(req, pathname) { const protectedPath = pathname.startsWith('/auth/') || (pathname.startsWith('/api/') && ['POST','PUT','PATCH','DELETE'].includes(req.method)); if (!protectedPath) return true; const key = `${clientAddress(req)}:${pathname.startsWith('/auth/') ? 'auth' : 'mutation'}`; return consumeRateLimit(key, pathname.startsWith('/auth/') ? 20 : 60); }
-const server=createServer(async(req,res)=>{try{const url=new URL(req.url,`http://${req.headers.host}`);if(!(await rateLimit(req,url.pathname)))return json(res,429,{error:'rate limit exceeded'});if(url.pathname==='/auth/login')return login(res,url.searchParams.get('returnTo')||'/ops.html');if(url.pathname==='/auth/callback')return await callback(res,url.searchParams);if(url.pathname==='/auth/logout')return logout(req,res);if(url.pathname.startsWith('/api/'))return await operator(req,res,url);let pathname=normalize(decodeURIComponent(url.pathname));if(pathname==='/'||pathname==='/ops')pathname='/ops.html';if(pathname.includes('..'))return json(res,400,{error:'invalid path'});const file=join(root,pathname);const content=await readFile(file);res.writeHead(200,{'content-type':types[extname(file)]||'application/octet-stream'});res.end(content)}catch(error){console.error(error);json(res,error.code==='ENOENT'?404:500,{error:error.code==='ENOENT'?'not found':'internal server error'})}});
-await migrate();server.listen(port,'0.0.0.0',()=>console.log(`AI Daily authenticated operations API listening on 0.0.0.0:${port}`));
+const server=createServer(async(req,res)=>{try{const url=new URL(req.url,`http://${req.headers.host}`);if(!(await rateLimit(req,url.pathname)))return json(res,429,{error:'rate limit exceeded'});if(url.pathname==='/auth/login')return login(res,url.searchParams.get('returnTo')||'/ops.html');if(url.pathname==='/auth/callback')return await callback(res,url.searchParams);if(url.pathname==='/auth/logout')return logout(req,res);if(url.pathname.startsWith('/api/'))return await operator(req,res,url);
+let pathname;try{pathname=decodeURIComponent(url.pathname)}catch{return json(res,400,{error:'invalid path'})}
+if(pathname==='/'||pathname==='/ops')pathname='/ops.html';
+const asset=publicAssets[pathname];if(!asset)return json(res,404,{error:'not found'});
+const content=await readFile(join(root,asset.file));res.writeHead(200,{'content-type':asset.type,'cache-control':'no-store',...securityHeaders});res.end(content)}catch(error){console.error(error);const status=error.status||(error.code==='ENOENT'?404:500);json(res,status,{error:status===500?'internal server error':error.message})}});
+await migrate();const host=process.env.HOST||'127.0.0.1';server.listen(port,host,()=>console.log(`AI Daily authenticated operations API listening on ${host}:${port}`));
