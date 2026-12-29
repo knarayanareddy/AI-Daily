@@ -26,7 +26,7 @@
   },
   "dependencies": {
     "@react-three/fiber": "^9.8.2",
-    "d3-force": "^3.0.0",
+    "d3-force": "^3.0.1",
     "fast-xml-parser": "^5.12.2",
     "jose": "^6.2.12",
     "pg": "^8.23.0",
