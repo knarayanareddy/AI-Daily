@@ -36,7 +36,7 @@ jobs:
           mkdir -p dist/data
           cp -R data/editions data/publications dist/data/
           cp data/news.json data/publication-manifest.json data/sources.json data/archive.json data/search-index.json dist/data/
-      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: dist
   deploy:
